@@ -26,8 +26,8 @@ class TestUserAlreadyBeenCreated(BaseClass):
         time.sleep(2)
         account = CreateUserPage(driver)
         time.sleep(2)
-        account.complete_All_Field_For_New_Account("Gonzalo", "Molina", "gonzalo.molina@darwoft.com",
-                                                   "Sol de Mayo 550", "Cordoba", "5000", "gonza_mol", "Chicharito10",
+        account.complete_All_Field_For_New_Account("Pedro", "Molina", "pedro.molina@darwoft.com",
+                                                   "Sol de Mayo 550", "Cordoba", "5000", "pedro_mol", "Chicharito10",
                                                    "Chicharito10")
 
         time.sleep(2)

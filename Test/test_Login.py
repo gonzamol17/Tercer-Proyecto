@@ -24,9 +24,10 @@ class TestLogin(BaseClass):
         logpa = LoginPage(driver)
         time.sleep(2)
         my = MyAccountPage(driver)
-        file = open("C:\\Users\\User\\PycharmProjects\\Tercer-Proyecto\\Datos\\Login.json", "r")
-        jsondata = file.read()
-        obj = json.loads(jsondata)
+        file_path = os.path.join(os.path.dirname(__file__), "..", "Datos", "Login.json")
+        file_path = os.path.abspath(file_path)
+        with open(file_path, "r", encoding="utf-8") as file:
+            obj = json.load(file)
         list = obj['users']
         #print(list)
         #print(len(list))

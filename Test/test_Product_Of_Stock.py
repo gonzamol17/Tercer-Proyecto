@@ -18,7 +18,7 @@ class TestProductOfStock(BaseClass):
         #driver.get(utils.URL)
         time.sleep(2)
         my = MyAccountPage(driver)
-        my.seleccionar_Producto_Books_Paperback()
+        my.seleccionar_ApperealAndAccesoriesTshirt()
         driver.execute_script("window.scrollTo(0, 400)")
         time.sleep(2)
         pp = ProductPage(driver)

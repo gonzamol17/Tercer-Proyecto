@@ -19,6 +19,8 @@ from Utils import utils as utils
 class TestFindProduct(BaseClass):
 
     def test_FindProduct(self):
+        log = self.get_Logger()
+        log.info("Está entrando a la página")
         driver = self.driver
         driver.get(utils.URL)
         time.sleep(2)

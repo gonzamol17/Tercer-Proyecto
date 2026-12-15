@@ -49,8 +49,3 @@ class TestVerify_Testimonials(BaseClass):
             print(Fore.GREEN+"El orden de los paperback listados es: " + str(lista2)+Fore.RESET)
         log.info("Ha finalizado la ejecución")
 
-
-
-#if __name__ == '__main__':
-#            unittest.main(testRunner=HtmlTestRunner.HTMLTestRunner(
-#               output='C:\\Users\\admin\\PycharmProjects\\TercerProyecto\\Reports'), verbosity=2)

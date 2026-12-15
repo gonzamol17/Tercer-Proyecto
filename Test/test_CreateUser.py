@@ -50,6 +50,3 @@ class TestCreateUser(BaseClass):
         assert x == 'MY ACCOUNT'
         print(Fore.GREEN +"Se ha creado exitosamente la cuenta del nuevo usuario")
 
-
-    if __name__ == '__main__':
-         unittest.main(testRunner=HtmlTestRunner.HTMLTestRunner(output='C:\\Users\\admin\\PycharmProjects\\TercerProyecto\\Reports'), verbosity=2)
