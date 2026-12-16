@@ -1,13 +1,51 @@
-Test/screenshots/git
-# Ignorar drivers de Selenium
-Drivers/chromedriver.exe
-Drivers/geckodriver.exe
-Data/logfile.log
-# Ignorar archivos de log y pyc
+Logs
+
+Utils/Data/
 *.log
-*.pyc
-Screenshots/
-Test/Reports
+
+Python cache
+
+pycache/
+*.py[cod]
+
+Virtual environments
+
+.venv/
+venv/
+env/
+
+Pytest
+
+.pytest_cache/
+
+Allure reports
+
+allure-results/
+allure-report/
+
+Reports: mantener carpeta, ignorar imágenes
+
+# Reports: ignorar imágenes
+Reports/*.png
+Reports/*.jpg
+Reports/*.jpeg
+Reports/*.webp
+
+IDEs
+
+.idea/
+.vscode/
+
+OS generated files
+
+.DS_Store
+Thumbs.db
+
+
+
+
+
+
 
 
 
